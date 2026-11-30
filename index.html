@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AXIS Portal – Graduation Check Portal</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#e9edf2;--card:#fff;--ink:#1f2933;--mut:#52606d;--sh:0 1px 3px rgba(31,41,51,.14);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif}
+.P{max-width:1612px;margin:0 auto;padding:12px}
+header{background:#cdeee8;border-radius:16px;padding:14px 22px;display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:12px}
+h1{margin:0;font:800 clamp(28px,3.6vw,48px)/1.05 Montserrat,sans-serif;letter-spacing:-.5px}
+header p{margin:6px 0 0;font:600 clamp(13px,1.2vw,17px)/1.35 Montserrat,sans-serif}
+.ack{max-width:420px;font-size:12.5px;line-height:1.4;color:var(--mut)}
+.ack b{color:var(--ink)}
+.cols{column-count:3;column-gap:12px}
+@media(max-width:1100px){.cols{column-count:2}}@media(max-width:700px){.cols{column-count:1}}
+.s{break-inside:avoid;margin:0 0 12px;display:flex;flex-direction:column;gap:6px}
+.h{font:700 16px Montserrat,sans-serif;padding:7px 14px;border-radius:10px}
+.k1{background:#cdeee8}.k2{background:#fde0c2}.k3{background:#cfe1fb}.k4{background:#fbd3da}.k5{background:#dcefc4}
+.c{background:var(--card);border-radius:12px;padding:9px 13px;box-shadow:var(--sh);font-size:14px;line-height:1.4}
+.g2,.g3{display:grid;gap:6px}.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}
+.t{background:var(--card);border-radius:10px;padding:7px 10px;box-shadow:var(--sh);font:700 13px/1.2 Montserrat,sans-serif}
+.t i{display:block;font:400 11.5px Inter;color:var(--mut);margin-top:2px}
+.m{background:var(--card);border-radius:10px;padding:8px 2px;text-align:center;box-shadow:var(--sh)}
+.m b{display:block;font:700 27px/1.1 Montserrat,sans-serif;color:#0f8b8d}
+.m:nth-child(3n+2) b{color:#d9692a}.m:nth-child(3n) b{color:#2f6fdb}
+.m i{display:block;font:600 10px Inter;letter-spacing:.5px;text-transform:uppercase;color:var(--mut);font-style:normal}
+.who{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.who div{background:var(--card);border-radius:10px;padding:7px 9px;box-shadow:var(--sh);font-size:11.5px;line-height:1.3;color:var(--mut)}
+.who b{display:block;font:700 14px Montserrat;color:var(--ink)}
+.dg{background:var(--card);border-radius:12px;padding:4px;box-shadow:var(--sh)}
+.dg pre{margin:0;text-align:center;font-family:Inter,sans-serif;line-height:0}
+.dg svg{width:100%!important;max-width:none!important;height:auto}
+.big{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.big div{background:var(--card);border-radius:12px;padding:8px 12px;box-shadow:var(--sh)}
+.big b{display:block;font:700 clamp(30px,3vw,42px)/1.05 Montserrat,sans-serif;color:#0f8b8d}
+.big div:nth-child(4n+2) b{color:#d9692a}.big div:nth-child(4n+3) b{color:#2f6fdb}.big div:nth-child(4n) b{color:#d6455d}
+.big span{display:block;font-size:12.5px;color:var(--mut);margin-top:3px;line-height:1.25}
+.tx{background:var(--card);border-radius:12px;padding:8px 12px;box-shadow:var(--sh);font-size:12px;line-height:1.42;color:#323f4b}.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{background:var(--card);border-radius:16px;padding:4px 11px;font-size:12.5px;font-weight:600;box-shadow:var(--sh)}
+
+
+header{background:linear-gradient(110deg,#0f8b8d,#2f6fdb);color:#fff;padding:18px 26px;box-shadow:0 2px 8px rgba(31,41,51,.18)}
+.ack{color:#e3f1f6}.ack b{color:#fff}
+.s{background:#fff;border-radius:16px;box-shadow:0 2px 8px rgba(31,41,51,.12);overflow:hidden;gap:0}
+.s>:not(.h){margin:9px 11px 0}.s>:last-child{margin-bottom:11px}
+.s1{--a:#0f8b8d}.s2{--a:#d9692a}.s3{--a:#2f6fdb}.s4{--a:#d6455d}.s5{--a:#2f9d6a}
+.h{border-radius:0;padding:9px 15px;color:#fff;font-size:15px;background:var(--a)!important}
+.s .c,.s .t,.s .m,.s .big div{background:#f3f6f9;box-shadow:none}
+.s .chips span{background:#f3f6f9;box-shadow:none}
+.s .dg{box-shadow:none;border:1px solid #e4e9ef}
+.sh{font:700 11px Montserrat;letter-spacing:.8px;text-transform:uppercase;color:var(--mut);margin-bottom:-3px!important}
+.gr{display:grid;gap:6px;grid-template-columns:repeat(var(--n,2),1fr)}
+.ck{display:flex;gap:7px;align-items:center;font:600 12px/1.2 Inter;background:#f3f6f9;border-radius:9px;padding:6px 8px}
+.ck::before{content:"✓";flex:none;width:18px;height:18px;border-radius:50%;background:var(--a);color:#fff;font-size:11px;line-height:18px;text-align:center}
+.ck.x::before{content:"✕";background:#d6455d}
+.rings{display:flex;justify-content:space-around;text-align:center;font-size:10.5px;color:var(--mut)}
+.rings>div{display:flex;flex-direction:column;align-items:center;gap:4px}
+.ring{width:72px;height:72px;border-radius:50%;background:conic-gradient(var(--a) calc(var(--p)*1%),#e4e9ef 0);display:grid;place-items:center;position:relative}
+.ring::after{content:"";position:absolute;inset:8px;background:#fff;border-radius:50%}
+.ring b{position:relative;z-index:1;font:700 12.5px Montserrat;color:var(--ink)}
+.ba em{display:block;font:700 12px Montserrat;font-style:normal;margin-bottom:2px}
+.bar{display:flex;align-items:center;gap:6px;margin:3px 0}.bar s{height:16px;border-radius:5px;display:block}.bar u{text-decoration:none;font:600 11.5px Inter;white-space:nowrap}
+.pb{display:flex;align-items:center;gap:8px;font:600 11.5px Inter}.pb span{width:42%}.pb s{flex:1;height:10px;border-radius:5px;background:linear-gradient(90deg,var(--a),#7cc5c6)}.pb u{text-decoration:none;font-weight:700;white-space:nowrap}
+.lays{display:flex;flex-direction:column;gap:5px}.lays div{display:flex;justify-content:space-between;gap:10px;border-radius:9px;padding:8px 11px;font-size:12px}.lays b{font:700 12px Montserrat;white-space:nowrap}.lays span{text-align:right;color:#323f4b}
+.arw{display:flex;align-items:center;gap:6px;text-align:center}.arw div{flex:1;background:#f3f6f9;border-radius:10px;padding:8px 4px;font:600 12px/1.4 Inter}.arw div.on{background:var(--a);color:#fff}.arw i{font-style:normal;font-size:20px;color:var(--a)}
+.tms{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.tm{background:#f3f6f9;border-radius:12px;padding:10px 6px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:3px}
+.tm b{font:700 12.5px Montserrat}.tm em{font:500 11px Inter;font-style:normal;color:var(--mut)}
+.av{width:42px;height:42px;border-radius:50%;background:var(--a);color:#fff;font:700 20px/42px Montserrat}
+.tm span{font:600 10.5px Inter;background:#fff;border-radius:10px;padding:2px 8px}
+.hm{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}.hm i{aspect-ratio:1.6;border-radius:4px;background:#e4e9ef}
+.hm .l1{background:#c8e8d2}.hm .l2{background:#8fd1a6}.hm .l3{background:#4fb57a}.hm .l4{background:#1f8a54}
+.cb{display:grid;grid-template-columns:repeat(10,1fr);gap:4px}.cb i{aspect-ratio:1;border-radius:4px;background:#e4e9ef}.cb i.f{background:#e8a468}
+.ivs{display:flex;flex-direction:column;gap:4px}.iv{position:relative;height:14px;background:#e4e9ef;border-radius:5px}.iv s{position:absolute;top:0;bottom:0;border-radius:5px;background:#7ba7ee}.iv.m s{background:#2f6fdb}
+</style>
+</head>
+<body>
+<div class="P">
+<header>
+<div><h1>AXIS Portal – Graduation Check Portal</h1>
+<p>Midam Srivastava 2023319 · Nihal Aswal 2023345 · Aanya Gupta 2023007<br>Advisor: Dr. Sumit J. Darak · Indraprastha Institute of Information Technology, Delhi · BTP 2026</p></div>
+<div class="ack"><b>Acknowledgment:</b> Thanks to Dr. Sumit J. Darak, Mr. Ashish Aggarwal and the Academic Department for guidance, feedback and testing.</div>
+</header>
+
+<div class="cols">
+<section class="s s1"><div class="h k1">Overview</div><div class="arw"><div>Spreadsheets<br>Google Forms<br>Manual email</div><i>→</i><div class="on">AXIS<br>rule-driven<br>workflows</div><i>→</i><div>Auditable<br>secure<br>automated</div></div><div class="chips"><span>Security track</span><span>Automation track</span></div></section>
+<section class="s s2"><div class="h k2">Measured Impact</div><div class="rings"><div><div class="ring" style="--p:100"><b>36/36</b></div>pen-test fixes</div><div><div class="ring" style="--p:100"><b>27/27</b></div>audit findings</div><div><div class="ring" style="--p:100"><b>631/631</b></div>routes mapped</div><div><div class="ring" style="--p:100"><b>20/20</b></div>uploads checked</div></div><div class="big"><div><b>−68%</b><span>CI runner load</span></div><div><b>150x</b><span>Excel reads</span></div><div><b>290K+</b><span>docs restored</span></div><div><b>50+</b><span>grad bugs fixed</span></div></div></section>
+<section class="s s3"><div class="h k3">Team</div><div class="tms"><div class="tm"><div class="av">N</div><b>Nihal Aswal</b><em>2023345</em><span>Security</span><span>RBAC</span><span>Results</span></div><div class="tm"><div class="av">M</div><b>Midam Srivastava</b><em>2023319</em><span>Infra</span><span>Exams</span><span>Graduation</span><span>CI/CD</span></div><div class="tm"><div class="av">A</div><b>Aanya Gupta</b><em>2023007</em><span>Notices</span><span>Awards</span><span>Leave</span><span>Logs</span><span>Docs</span></div></div></section>
+<section class="s s4"><div class="h k4">Problem → Goals</div><div class="sh">Before</div><div class="gr" style="--n:2"><div class="ck x">Manual eligibility checks</div><div class="ck x">No audit trail</div><div class="ck x">Clerical email work</div><div class="ck x">Broken access control</div><div class="ck x">Weak sessions</div><div class="ck x">SSH and storage failures</div></div><div class="sh">Objectives</div><div class="gr" style="--n:2"><div class="ck">Automate workflows</div><div class="ck">Remediate security</div><div class="ck">Harden posture</div><div class="ck">Reliable infra</div><div class="ck">New modules</div><div class="ck">CI/CD pipeline</div></div></section>
+<section class="s s5"><div class="h k5">Tech Stack</div><div class="chips"><span>Angular</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>GridFS</span><span>Redis</span><span>Google Sheets API</span><span>Nodemailer</span><span>ExcelJS</span><span>NGINX</span><span>Docker</span><span>Gemini</span></div></section>
+<section class="s s1"><div class="h k1">System Architecture</div><div class="lays"><div style="background:#cfe9ea"><b>Users</b><span>Students · Faculty · Admin</span></div><div style="background:#cfe1fb"><b>Presentation</b><span>Angular portals · RBAC guards</span></div><div style="background:#d8f0e0"><b>API</b><span>Express · CSRF · rate limit · JWT</span></div><div style="background:#fde0c2"><b>Business logic</b><span>Graduation · Results · Letters · Exams</span></div><div style="background:#fbd3da"><b>Data</b><span>MongoDB · GridFS · Redis cache</span></div><div style="background:#f7efb8"><b>Integration</b><span>Sheets · Nodemailer · ExcelJS · Gemini</span></div></div></section>
+<section class="s s2"><div class="h k2">Security &amp; Zero-Trust</div><div class="dg"><pre class="mermaid">
+%%{init:{'themeVariables':{'fontFamily':'Montserrat, sans-serif','fontSize':'13px','lineColor':'#7b8794'}}}%%
+flowchart LR
+A["Pen-test<br/>36 findings"]:::y --> B["Fail-closed<br/>JWT"]:::o --> C["Live roles<br/>30 s disable"]:::r --> D["Single-use<br/>handoff"]:::p --> E["Magic-byte<br/>20 uploads"]:::g
+classDef g fill:#a8e6c6,stroke:#2f9d6a,color:#1f2933
+classDef o fill:#f4b183,stroke:#c2561b,color:#1f2933
+classDef p fill:#d9c8f7,stroke:#8c6bd1,color:#1f2933
+classDef r fill:#f2a0ae,stroke:#c8384f,color:#1f2933
+classDef y fill:#f6e27a,stroke:#b59a1b,color:#1f2933
+</pre></div><div class="gr" style="--n:3"><div class="ck">CSRF defense</div><div class="ck">3-tier rate limit</div><div class="ck">No fallback secrets</div><div class="ck">Account disable 30 s</div><div class="ck">Live role lookup</div><div class="ck">Pinned HS256</div><div class="ck">2-min handoff token</div><div class="ck">Tokens in headers</div><div class="ck">Async Excel cache</div><div class="ck">No shell exec</div><div class="ck">IDOR guard</div><div class="ck">ReDoS defense</div><div class="ck">NoSQL sanitizing</div><div class="ck">Crypto audit IDs</div><div class="ck">Error sanitizing</div><div class="ck">RAG perimeter</div></div><div class="pb"><span>File signature</span><s></s><u>37/37</u></div><div class="pb"><span>Timetable / IDOR</span><s></s><u>25/25</u></div><div class="pb"><span>CSRF / rate limit</span><s></s><u>23/23</u></div><div class="pb"><span>Meta / room</span><s></s><u>22/22</u></div></section>
+<section class="s s3"><div class="h k3">Access Control (RBAC)</div><div class="dg"><pre class="mermaid">
+%%{init:{'themeVariables':{'fontFamily':'Montserrat, sans-serif','fontSize':'13px','lineColor':'#7b8794'}}}%%
+flowchart LR
+A["Page request"]:::b --> B["Angular<br/>route guard"]:::g --> C["Backend<br/>middleware"]:::y --> D{"Cache<br/>LRU then Redis"}:::o
+D -->|hit| E["Allow"]:::g
+D -->|miss| F["MongoDB<br/>lookup"]:::r --> E
+classDef b fill:#a9dcf5,stroke:#2b8fc4,color:#1f2933
+classDef g fill:#a8e6c6,stroke:#2f9d6a,color:#1f2933
+classDef o fill:#f4b183,stroke:#c2561b,color:#1f2933
+classDef r fill:#f2a0ae,stroke:#c8384f,color:#1f2933
+classDef y fill:#f6e27a,stroke:#b59a1b,color:#1f2933
+</pre></div><div class="ba"><em>Authorization lookup</em><div class="bar"><s style="width:68%;background:#d6455d"></s><u>299–709 ms</u></div><div class="bar"><s style="width:2%;background:#2f9d6a"></s><u>&lt;0.01 ms</u></div></div><div class="pb"><span>631 routes ↔ 681 RBAC IDs</span><s></s><u>0 unmapped</u></div><div class="gr" style="--n:3"><div class="ck">Route guards</div><div class="ck">Dynamic sidebar</div><div class="ck">Action-level rights</div><div class="ck">Role hierarchy</div><div class="ck">CSP + CORS</div><div class="ck">Login pre-warm</div></div></section>
+<section class="s s4"><div class="h k4">Faculty Operations</div><div class="gr" style="--n:3"><div class="ck">Ph.D. coins</div><div class="ck">Sabbatical lien</div><div class="ck">Course history</div><div class="ck">Announcements</div><div class="ck">Coin transfers</div><div class="ck">Ledger schema</div></div></section>
+<section class="s s5"><div class="h k5">Result Declaration</div><div class="dg"><pre class="mermaid">
+%%{init:{'themeVariables':{'fontFamily':'Montserrat, sans-serif','fontSize':'13px','lineColor':'#7b8794'}}}%%
+flowchart LR
+A["Section<br/>grades"]:::b --> B["Two-phase<br/>freeze"]:::g --> C["‘I’ grade<br/>tracking"]:::y --> D["ACID promote<br/>+ quarantine"]:::o --> E["Declared +<br/>checklist"]:::r
+E -. revert .-> B
+classDef b fill:#a9dcf5,stroke:#2b8fc4,color:#1f2933
+classDef g fill:#a8e6c6,stroke:#2f9d6a,color:#1f2933
+classDef o fill:#f4b183,stroke:#c2561b,color:#1f2933
+classDef r fill:#f2a0ae,stroke:#c8384f,color:#1f2933
+classDef y fill:#f6e27a,stroke:#b59a1b,color:#1f2933
+</pre></div><div class="ba"><em>Timetable export memory</em><div class="bar"><s style="width:68%;background:#d6455d"></s><u>180 MB</u></div><div class="bar"><s style="width:5%;background:#2f9d6a"></s><u>&lt;12 MB</u></div></div></section>
+<section class="s s1"><div class="h k1">Infrastructure &amp; AI Chat</div><div class="pb"><span>Disk I/O wait (HDD)</span><s></s><u>49–62%</u></div><div class="gr" style="--n:2"><div class="ck">Network isolation</div><div class="ck">Token-bucket limits</div><div class="ck">Prompt-injection filter</div><div class="ck">PII redaction</div><div class="ck">Vector store ACLs</div><div class="ck">Backup + recovery</div></div></section>
+<section class="s s2"><div class="h k2">Exam Scheduling</div><div class="dg"><pre class="mermaid">
+%%{init:{'themeVariables':{'fontFamily':'Montserrat, sans-serif','fontSize':'13px','lineColor':'#7b8794'}}}%%
+flowchart LR
+A["Correlation<br/>matrix"]:::b --> B["Graph-coloring<br/>no clashes"]:::g --> C["Checkerboard<br/>seating"]:::y --> D["6 PM<br/>reminder"]:::o
+classDef b fill:#a9dcf5,stroke:#2b8fc4,color:#1f2933
+classDef g fill:#a8e6c6,stroke:#2f9d6a,color:#1f2933
+classDef o fill:#f4b183,stroke:#c2561b,color:#1f2933
+classDef y fill:#f6e27a,stroke:#b59a1b,color:#1f2933
+</pre></div></section>
+<section class="s s3"><div class="h k3">Graduation Engine</div><div class="dg"><pre class="mermaid">
+%%{init:{'themeVariables':{'fontFamily':'Montserrat, sans-serif','fontSize':'13px','lineColor':'#7b8794'}}}%%
+flowchart LR
+A["Roll no."]:::b --> B["Load<br/>rules"]:::b --> C["Fetch<br/>grades"]:::g --> D["Apply<br/>rules"]:::g --> E["CGPA +<br/>credits"]:::y --> F["Thesis +<br/>special"]:::o --> G["Checklist"]:::r
+classDef b fill:#a9dcf5,stroke:#2b8fc4,color:#1f2933
+classDef g fill:#a8e6c6,stroke:#2f9d6a,color:#1f2933
+classDef o fill:#f4b183,stroke:#c2561b,color:#1f2933
+classDef r fill:#f2a0ae,stroke:#c8384f,color:#1f2933
+classDef y fill:#f6e27a,stroke:#b59a1b,color:#1f2933
+</pre></div><div class="gr" style="--n:2"><div class="ck">Rule matrix</div><div class="ck">Credit audit</div><div class="ck">Special courses</div><div class="ck">Audit dashboard</div></div></section>
+<section class="s s4"><div class="h k4">RAG Backend</div><div class="dg"><pre class="mermaid">
+%%{init:{'themeVariables':{'fontFamily':'Montserrat, sans-serif','fontSize':'13px','lineColor':'#7b8794'}}}%%
+flowchart LR
+A["Regulation<br/>docs"]:::b -->|SFTP sync| B["Extract +<br/>chunk"]:::g --> C["In-memory<br/>retrieval"]:::y --> D["Gemini<br/>answer"]:::o
+classDef b fill:#a9dcf5,stroke:#2b8fc4,color:#1f2933
+classDef g fill:#a8e6c6,stroke:#2f9d6a,color:#1f2933
+classDef o fill:#f4b183,stroke:#c2561b,color:#1f2933
+classDef y fill:#f6e27a,stroke:#b59a1b,color:#1f2933
+</pre></div><div class="gr" style="--n:2"><div class="ck">SSH tunnel isolation</div><div class="ck">Perimeter sandbox</div><div class="ck">REST API</div><div class="ck">Secure SFTP</div></div></section>
+<section class="s s5"><div class="h k5">Database Audit</div><div class="dg"><pre class="mermaid">
+%%{init:{'themeVariables':{'fontFamily':'Montserrat, sans-serif','fontSize':'13px','lineColor':'#7b8794'}}}%%
+flowchart LR
+A["Phase I<br/>normalize data"]:::b --> B["Phase II<br/>ingress sanitization"]:::y --> C["Phase III<br/>DB constraints"]:::g
+classDef b fill:#a9dcf5,stroke:#2b8fc4,color:#1f2933
+classDef g fill:#a8e6c6,stroke:#2f9d6a,color:#1f2933
+classDef y fill:#f6e27a,stroke:#b59a1b,color:#1f2933
+</pre></div><div class="gr" style="--n:3"><div class="ck">Casing fixes</div><div class="ck">Orphan records</div><div class="ck">Missing indices</div></div></section>
+<section class="s s1"><div class="h k1">CI/CD Pipeline</div><div class="dg"><pre class="mermaid">
+%%{init:{'themeVariables':{'fontFamily':'Montserrat, sans-serif','fontSize':'13px','lineColor':'#7b8794'}}}%%
+flowchart LR
+P["Push"]:::b --> C["CI build<br/>+ test"]:::g --> D["Docker<br/>142 MB"]:::y --> G{"Approval"}:::o --> B["Blue-green"]:::p --> H{"Health<br/>check"}:::g
+H -->|pass| L["Live"]:::b
+H -->|fail| R["Auto rollback"]:::r
+classDef b fill:#a9dcf5,stroke:#2b8fc4,color:#1f2933
+classDef g fill:#a8e6c6,stroke:#2f9d6a,color:#1f2933
+classDef o fill:#f4b183,stroke:#c2561b,color:#1f2933
+classDef p fill:#d9c8f7,stroke:#8c6bd1,color:#1f2933
+classDef r fill:#f2a0ae,stroke:#c8384f,color:#1f2933
+classDef y fill:#f6e27a,stroke:#b59a1b,color:#1f2933
+</pre></div><div class="ba"><em>Backend image</em><div class="bar"><s style="width:68%;background:#d6455d"></s><u>1.2 GB</u></div><div class="bar"><s style="width:8%;background:#2f9d6a"></s><u>142 MB</u></div></div><div class="gr" style="--n:3"><div class="ck">Path triggers</div><div class="ck">Ephemeral previews</div><div class="ck">Canary rollout</div><div class="ck">Zero-downtime DB</div><div class="ck">Secrets mgmt</div><div class="ck">Telemetry</div></div></section>
+<section class="s s2"><div class="h k2">Warning &amp; Termination</div><div class="dg"><pre class="mermaid">
+%%{init:{'themeVariables':{'fontFamily':'Montserrat, sans-serif','fontSize':'13px','lineColor':'#7b8794'}}}%%
+flowchart LR
+A["Standing<br/>evaluation"]:::b --> B["P1: M.Tech<br/>termination"]:::r --> C["P2: warning<br/>3-way class"]:::y --> D["Letters: stream<br/>or bulk ZIP"]:::g
+D --> E["Overrides<br/>preserved"]:::p
+classDef b fill:#a9dcf5,stroke:#2b8fc4,color:#1f2933
+classDef g fill:#a8e6c6,stroke:#2f9d6a,color:#1f2933
+classDef p fill:#d9c8f7,stroke:#8c6bd1,color:#1f2933
+classDef r fill:#f2a0ae,stroke:#c8384f,color:#1f2933
+classDef y fill:#f6e27a,stroke:#b59a1b,color:#1f2933
+</pre></div><div class="gr" style="--n:2"><div class="ck">Legal stamping</div><div class="ck">p-limit(10) bulk</div><div class="ck">250 records tested</div><div class="ck">M.Tech baselines</div></div></section>
+<section class="s s3"><div class="h k3">Dean’s &amp; Convocation Awards</div><div class="big"><div><b>12</b><span>batches prefetch-indexed</span></div></div><div class="gr" style="--n:2"><div class="ck">Dean’s awards</div><div class="ck">Convocation medals</div><div class="ck">Auto eligibility</div><div class="ck">Hash index</div></div></section>
+<section class="s s4"><div class="h k4">Medical Leave</div><div class="dg"><pre class="mermaid">
+%%{init:{'themeVariables':{'fontFamily':'Montserrat, sans-serif','fontSize':'13px','lineColor':'#7b8794'}}}%%
+flowchart LR
+S["Student<br/>request"]:::b --> A["Admin note<br/>(mandatory)"]:::y --> U["UG Chair<br/>decision"]:::o --> M["SMTP<br/>alert"]:::g
+U -. revert .-> A
+classDef b fill:#a9dcf5,stroke:#2b8fc4,color:#1f2933
+classDef g fill:#a8e6c6,stroke:#2f9d6a,color:#1f2933
+classDef o fill:#f4b183,stroke:#c2561b,color:#1f2933
+classDef y fill:#f6e27a,stroke:#b59a1b,color:#1f2933
+</pre></div><div class="gr" style="--n:2"><div class="ck">Quick comments</div><div class="ck">Date filters</div><div class="ck">100% rollback</div><div class="ck">0 double counts</div></div></section>
+<section class="s s5"><div class="h k5">User Logs &amp; Stats</div><div class="dg"><pre class="mermaid">
+%%{init:{'themeVariables':{'fontFamily':'Montserrat, sans-serif','fontSize':'13px','lineColor':'#7b8794'}}}%%
+flowchart LR
+A["Raw<br/>logs"]:::b --> B["Noise<br/>filter"]:::y --> C["Identity<br/>humanized"]:::g --> D["CHANGE vs<br/>VIEW"]:::o --> E["Heatmap<br/>+ KPIs"]:::r
+classDef b fill:#a9dcf5,stroke:#2b8fc4,color:#1f2933
+classDef g fill:#a8e6c6,stroke:#2f9d6a,color:#1f2933
+classDef o fill:#f4b183,stroke:#c2561b,color:#1f2933
+classDef r fill:#f2a0ae,stroke:#c8384f,color:#1f2933
+classDef y fill:#f6e27a,stroke:#b59a1b,color:#1f2933
+</pre></div></section>
+<section class="s s1"><div class="h k1">Request for Documents</div><div class="dg"><pre class="mermaid">
+%%{init:{'themeVariables':{'fontFamily':'Montserrat, sans-serif','fontSize':'13px','lineColor':'#7b8794'}}}%%
+flowchart LR
+A["UG / PG<br/>request"]:::b --> B["Dual-collection<br/>resolution"]:::g --> C["Request ID<br/>upsert"]:::y --> D["3 queues<br/>+ headless gen"]:::o --> E["Storage +<br/>signed PDF email"]:::r
+classDef b fill:#a9dcf5,stroke:#2b8fc4,color:#1f2933
+classDef g fill:#a8e6c6,stroke:#2f9d6a,color:#1f2933
+classDef o fill:#f4b183,stroke:#c2561b,color:#1f2933
+classDef r fill:#f2a0ae,stroke:#c8384f,color:#1f2933
+classDef y fill:#f6e27a,stroke:#b59a1b,color:#1f2933
+</pre></div><div class="gr" style="--n:2"><div class="ck">TA-ship certificate</div><div class="ck">Fee demand letter</div><div class="ck">Internship NOC</div><div class="ck">Research NOC</div><div class="ck">2-year grad date</div><div class="ck">Cancel with reason</div></div></section>
+<section class="s s2"><div class="h k2">Future Scope</div><div class="chips"><span>SSD migration</span><span>CI/CD staging</span><span>RS256 JWT</span><span>HttpOnly cookies</span><span>Redis rate limits</span><span>Ph.D. milestones</span><span>Direct notice email</span><span>WebSocket logs</span></div></section>
+</div>
+</div>
+
+<!--claude-mermaid-runtime-begin:3847-->
+<style>.mermaid-diagram{margin-block:4px}.mermaid-diagram svg{display:block;margin:0 auto;max-width:100%;height:auto}</style>
+<script src="/_runtime/mermaid-11.16.1.min.js"></script>
+<script>(function(){
+var CFG={"palettes":{"light":{"surface":"#f4efe4","text":"#42392e","line":"#8a7f6d","border":"#7a6c52","bg":"#fffdf8"},"dark":{"surface":"#262b34","text":"#f2f3f5","line":"#a8adb8","border":"#9aa4b8","bg":"#1f232b"}}};
+if(typeof mermaid==='undefined')return;
+var pres=Array.prototype.slice.call(document.querySelectorAll('pre.mermaid')).filter(function(p){if(p.hasAttribute('data-claude-mermaid-claimed'))return false;p.setAttribute('data-claude-mermaid-claimed','1');return true;});
+if(!pres.length)return;
+var mq=window.matchMedia?window.matchMedia('(prefers-color-scheme: dark)'):null;
+var root=document.documentElement;
+function source(el){
+var out='';
+for(var n=el.firstChild;n;n=n.nextSibling){
+if(n.nodeType===3)out+=n.data;
+else if(n.nodeName==='BR')out+='<br>';
+else if(n.nodeType===1)out+=(out.slice(-1)==='<'&&n.textContent[0]==='>'?'<'+n.localName+'>':'')+source(n);
+}
+return out;
+}
+var items=pres.map(function(pre){
+var mount=document.createElement('div');mount.className='mermaid-diagram';
+return {pre:pre,mount:mount,src:source(pre),text:pre.textContent};
+});
+var seq=0;
+var renderGen=0;
+var lastKey='';
+function pageBg(fallback){
+var els=[document.body,document.documentElement];
+for(var i=0;i<els.length;i++){
+var c=els[i]&&getComputedStyle(els[i]).backgroundColor;
+if(c&&c!=='transparent'&&c!=='rgba(0, 0, 0, 0)')return c;
+}
+return fallback;
+}
+function render(){
+var theme=root.getAttribute('data-theme');
+var dark=theme==='dark'||(!!(mq&&mq.matches)&&theme!=='light');
+var pal=dark?CFG.palettes.dark:CFG.palettes.light;
+var bg=pageBg(pal.bg);
+var key=(dark?'d':'l')+'|'+bg;
+if(key===lastKey)return;
+lastKey=key;
+var gen=++renderGen;
+var font=getComputedStyle(document.body).fontFamily||'sans-serif';
+var nat={useMaxWidth:false};
+mermaid.initialize({
+startOnLoad:false,securityLevel:'strict',theme:'base',
+flowchart:nat,sequence:nat,er:nat,state:nat,class:nat,pie:nat,
+gantt:nat,journey:nat,timeline:nat,gitGraph:nat,mindmap:nat,xyChart:nat,
+quadrantChart:nat,sankey:nat,c4:nat,requirement:nat,block:nat,
+packet:nat,kanban:nat,architecture:nat,radar:nat,
+themeVariables:{background:bg,mainBkg:pal.surface,primaryColor:pal.surface,
+primaryTextColor:pal.text,lineColor:pal.line,primaryBorderColor:pal.border,
+nodeBorder:pal.border,clusterBorder:pal.border,edgeLabelBackground:bg,
+clusterBkg:'rgba(127,127,127,0.07)',titleColor:pal.text,
+darkMode:dark,rowOdd:bg,rowEven:'rgba(127,127,127,0.07)',
+attributeBackgroundColorOdd:bg,attributeBackgroundColorEven:'rgba(127,127,127,0.07)',
+fontSize:'16px',fontFamily:font},
+themeCSS:'.node rect, .node circle, .node polygon, .node path, .cluster rect { stroke-width: 2px; }'
+});
+items.forEach(function(it){
+var id='claude-mermaid-'+seq++;
+mermaid.render(id,it.src).catch(function(e){
+if(it.src===it.text)throw e;
+return mermaid.render(id,it.text);
+}).then(function(r){
+if(gen!==renderGen)return;
+var prev=it.pre.previousElementSibling;
+if(prev&&prev.className==='mermaid-diagram'&&prev!==it.mount)return;
+it.mount.innerHTML=r.svg;
+if(!it.mount.parentNode)it.pre.parentNode.insertBefore(it.mount,it.pre);
+it.pre.style.display='none';
+},function(){
+var scratch=document.getElementById(id);
+if(scratch)scratch.parentNode.removeChild(scratch);
+scratch=document.getElementById('d'+id);
+if(scratch)scratch.parentNode.removeChild(scratch);
+if(gen!==renderGen)return;
+if(it.mount.parentNode)it.mount.parentNode.removeChild(it.mount);
+it.pre.style.display='';
+});
+});
+}
+render();
+if(mq&&mq.addEventListener)mq.addEventListener('change',render);
+if(typeof MutationObserver!=='undefined')new MutationObserver(render).observe(root,{attributes:true,attributeFilter:['data-theme']});
+})();</script>
+<!--claude-mermaid-runtime-end-->
+</body>
+</html>
